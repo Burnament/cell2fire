@@ -1,17 +1,26 @@
-<div class="eyebrow">BURNAMENT / MODEL REPOSITORY TEMPLATE</div>
+<div class="eyebrow">BURNAMENT / CELL2FIRE</div>
 
-# Different fire models.<br>Shared evidence.
+# Cell2Fire
 
-Compare how simulated fires grow, one perimeter at a time. This repository connects
-model-specific computation to a common record of inputs, geometry and reproducibility.
+**Cell-based landscape planning.** Cell2Fire is an open-source cell-based forest fire-growth simulator designed to integrate with landscape management and optimization. The 2021 model paper links spatial spread simulation to fuel treatment and harvest planning.
 
-[Run the example](getting-started.md){ .md-button .md-button--primary }
-[Read the contract](contract.md){ .md-button }
+[Model guide](model.md){ .md-button .md-button--primary }
+[Research & citations](literature.md){ .md-button }
 
-!!! info "Template status · synthetic demonstration"
-    No fire simulator or real observations are bundled. Example polygons demonstrate
-    the pipeline; they do not measure model skill. Cloud execution and lake uploads
-    require configuration in each model repository.
+## How this model works
+
+A landscape is divided into cells with fuel, weather, moisture and terrain attributes. Independent spread relationships, such as Canadian FBP, govern within-cell elliptical growth and propagation between cells.
+
+**Comparison context.** Grid discretization, spread factors and stochastic settings affect growth. Published comparisons are scenario-specific. The upstream README points to the more actively maintained C2FK fork; identify which lineage a run uses.
+
+[Upstream documentation and software](model.md#authoritative-starting-points)
+
+!!! info "Integration status · shared tools ready"
+    This is the Burnament model integration repository, separate from upstream
+    Cell2Fire. Native simulator execution is not implemented here. The example below
+    uses synthetic polygons and does not measure Cell2Fire skill.
+
+[Run the contract example](getting-started.md) · [Read the shared contract](contract.md)
 
 ## From inputs to comparison
 
@@ -35,7 +44,7 @@ model-specific computation to a common record of inputs, geometry and reproducib
 
 </div>
 
-## A visible chain of evidence
+## Synthetic interchange demonstration
 
 The demonstration grows a square from 100 to 300 metres on a side. Its area increases
 from 10,000 to 90,000 m² while its perimeter increases from 400 to 1,200 m.
@@ -51,4 +60,4 @@ The shared layer produces comparable metrics and a provenance-preserving bundle.
 The tournament analysis must also match scenario, observation time, resolution and
 measurement conventions before drawing conclusions.
 
-[Set up a model repository](getting-started.md) · [Data lake and operations](operations.md)
+[Set up this model integration](getting-started.md) · [Data lake and operations](operations.md)
