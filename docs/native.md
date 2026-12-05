@@ -35,3 +35,7 @@ rank. Review and complete the defaults/learned-parameter inventory first.
 Use [data_supply](https://burnament.github.io/data_supply/) for bounded common
 inputs and source receipts. Keep future FIRED geometry and completed-fire VASE
 properties in evaluation, apart from predictive inputs.
+
+## Reproduce the local sample smoke
+
+The ignored engine checkout is pinned to `b860bcc57757172d20371dd4cca93f0ad8a6c598` and uses upstream `data/Sub40x40`. Build in `cell2fire/Cell2FireC` with `make -j2 CC=/opt/homebrew/bin/g++-15 EIGENDIR=/opt/homebrew/include/eigen3 'CFLAGS=-std=c++17 -O2 -fmax-errors=3 -I/opt/homebrew/include/eigen3 -I/opt/homebrew/include' 'LIBS=-fPIC -fno-strict-aliasing -fexceptions -DNDEBUG -DIL_STD -lm -lpthread'`. C++17 was necessary for the installed Eigen; solver source was unchanged. The portable arguments and declared inputs live in `config/native-case.json`. Run `python automation/run_native.py --output results/NEW-ID`. The tested sample produced eight grids and 263 burned cells. The [sanitized receipt](https://github.com/Burnament/cell2fire/blob/main/evidence/native-smoke.json) remains unranked. Preserve GPL-3.0 and review sample-data/dependency rights before redistribution.

@@ -1,0 +1,180 @@
+{
+  "schema_version": "1.0.0",
+  "model_id": "cell2fire",
+  "scenario_id": "upstream-sub40x40-one-realization",
+  "purpose": "native-smoke",
+  "timestamp": "2026-12-05T16:33:21.847926+00:00",
+  "engine_commit": "b860bcc57757172d20371dd4cca93f0ad8a6c598",
+  "engine_dirty": false,
+  "engine_patch_sha256": null,
+  "executable_sha256": "9fa6ccbd0d1d587a10bf21f1c3fef9f17bb4d0db89e864cf04cdd15fa620395d",
+  "argv": [
+    "{engine_root}/cell2fire/Cell2FireC/Cell2Fire",
+    "--input-instance-folder",
+    "{engine_root}/data/Sub40x40/",
+    "--output-folder",
+    "{output}",
+    "--ignitions",
+    "--sim-years",
+    "1",
+    "--nsims",
+    "1",
+    "--grids",
+    "--final-grid",
+    "--Fire-Period-Length",
+    "1.0",
+    "--weather",
+    "rows",
+    "--nweathers",
+    "1",
+    "--output-messages",
+    "--ROS-CV",
+    "0.0",
+    "--seed",
+    "123",
+    "--IgnitionRad",
+    "0",
+    "--HFactor",
+    "1.0",
+    "--FFactor",
+    "1.0",
+    "--BFactor",
+    "1.0",
+    "--EFactor",
+    "1.0"
+  ],
+  "environment": {},
+  "status": "completed",
+  "exit_code": 0,
+  "timed_out": false,
+  "missing_outputs": [],
+  "accounting": {
+    "schema_version": "1.0.0",
+    "review_status": "pending",
+    "parameters": {
+      "coverage": "declared-only; engine defaults not exhaustively expanded",
+      "active_scalar_count": null,
+      "calibrated_scalar_count": null,
+      "declared_scalar_count": 11,
+      "entries": [
+        {
+          "name": "sim-years",
+          "kind": "fixed",
+          "dimensions": 1
+        },
+        {
+          "name": "nsims",
+          "kind": "fixed",
+          "dimensions": 1
+        },
+        {
+          "name": "Fire-Period-Length",
+          "kind": "fixed",
+          "dimensions": 1
+        },
+        {
+          "name": "nweathers",
+          "kind": "fixed",
+          "dimensions": 1
+        },
+        {
+          "name": "ROS-CV",
+          "kind": "fixed",
+          "dimensions": 1
+        },
+        {
+          "name": "seed",
+          "kind": "fixed",
+          "dimensions": 1
+        },
+        {
+          "name": "IgnitionRad",
+          "kind": "fixed",
+          "dimensions": 1
+        },
+        {
+          "name": "HFactor",
+          "kind": "fixed",
+          "dimensions": 1
+        },
+        {
+          "name": "FFactor",
+          "kind": "fixed",
+          "dimensions": 1
+        },
+        {
+          "name": "BFactor",
+          "kind": "fixed",
+          "dimensions": 1
+        },
+        {
+          "name": "EFactor",
+          "kind": "fixed",
+          "dimensions": 1
+        }
+      ]
+    },
+    "data": {
+      "coverage": "declared-case-inputs; runtime file reads not traced",
+      "logical_dataset_count": 1,
+      "staged_input_bytes": 107658,
+      "transferred_bytes": null,
+      "datasets": [
+        {
+          "dataset_id": "cell2fire-upstream-sub40x40",
+          "version": "b860bcc57757172d20371dd4cca93f0ad8a6c598",
+          "role": "model-input",
+          "assets": [
+            {
+              "path": "data/Sub40x40/Data.csv",
+              "sha256": "411b6f427acb4b8adbd1a46e8a558d41faffabd39e9003607b0fd25c79d697bc",
+              "size_bytes": 91772
+            },
+            {
+              "path": "data/Sub40x40/Forest.asc",
+              "sha256": "57725f8c812dc65f9e61bdb77f837b7eb3f076253b9d1b91ddd2954141030ebe",
+              "size_bytes": 4191
+            },
+            {
+              "path": "data/Sub40x40/Ignitions.csv",
+              "sha256": "c41faaddfa1766df819555e49e0f31667d91b8496a0a138f15f7f8ce938637c0",
+              "size_bytes": 22
+            },
+            {
+              "path": "data/Sub40x40/Weather.csv",
+              "sha256": "f3f180a4b4f66b3c321ca37e63def4833936e6ab7787416bade1f9d0a9ba5b68",
+              "size_bytes": 606
+            },
+            {
+              "path": "data/Sub40x40/fbp_lookup_table.csv",
+              "sha256": "9ff5b23cbff4b5dff8595c9d37885da359634a80671ae56ce8e0d30396be7ea2",
+              "size_bytes": 11067
+            }
+          ]
+        }
+      ],
+      "generated_configuration": []
+    },
+    "compute": {
+      "wall_seconds": 0.1223190410528332,
+      "cpu_seconds": 0.07994499999999999,
+      "peak_process_rss_bytes": 8978432,
+      "scope": "native-local-process-tree",
+      "device": "cpu",
+      "cache_state": "uncontrolled",
+      "scope_limits": "No remote-node, GPU or aggregate-concurrent-memory accounting",
+      "hardware_id": "local-apple-arm64",
+      "architecture": "arm64",
+      "os": "Darwin",
+      "logical_cpus": 16,
+      "accelerator_seconds": null,
+      "compute_usd": null,
+      "preparation_cpu_seconds": null,
+      "training_cpu_seconds": null
+    }
+  },
+  "measurement_implementation_sha256": "ca9910a519a319b6b79596bb6eaf417ec2d10ad397f0f2fd5e466ad17a1bddec",
+  "case_sha256": "4d3bbd678c08420be57aaeb049a36e7bf5f1805a85c62646c441d084c68557c0",
+  "scientific_accuracy_validated": false,
+  "eligible_for_benchmark": false
+}

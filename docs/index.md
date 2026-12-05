@@ -17,7 +17,7 @@ A landscape is divided into cells with fuel, weather, moisture and terrain attri
 
 !!! info "Integration status · shared tools ready"
     This is the Burnament model integration repository, separate from upstream
-    Cell2Fire. Native simulator execution is not implemented here. The example below
+    Cell2Fire. A pinned native/component smoke has executed locally; see [native setup](native.md). Historical benchmark adaptation and validation remain pending. The example below
     uses synthetic polygons and does not measure Cell2Fire skill.
 
 [Run the contract example](getting-started.md) · [Read the shared contract](contract.md)

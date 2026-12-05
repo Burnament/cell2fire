@@ -1,0 +1,22 @@
+diff --git a/cell2fire/Cell2FireC/Cell2Fire.cpp b/cell2fire/Cell2FireC/Cell2Fire.cpp
+index 951fb9b..b02b90d 100644
+--- a/cell2fire/Cell2FireC/Cell2Fire.cpp
++++ b/cell2fire/Cell2FireC/Cell2Fire.cpp
+@@ -16,6 +16,7 @@ __maintainer__ = "Jaime Carrasco, Cristobal Pais, David Woodruff"
+ 
+ // Include libraries
+ #include <omp.h>
++#include <fstream>
+ #include <stdexcept>
+ #include <stdio.h>
+ #include <stdlib.h>
+@@ -989,6 +990,9 @@ void Cell2Fire::GetMessages(std::unordered_map<int, std::vector<int>> sendMessag
+ 				
+ 				// Update the burntlist
+ 				if (checkBurnt) {
++                    // Observation only: record successful ignition at the end of this discrete step.
++                    std::ofstream trace(this->args.OutFolder + "/arrival-trace.csv", std::ios::app);
++                    trace << this->year << "," << it->second.realId << "," << (this->fire_period[this->year-1]+1)*this->args.FirePeriodLen*60.0 << "\n";
+ 					burntList.insert(it->second.realId);
+ 					
+ 					// Cleaning step
