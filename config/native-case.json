@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "model_id": "cell2fire",
+  "purpose": "native-smoke",
+  "scenario_id": "upstream-sub40x40-one-realization",
+  "engine_commit": "b860bcc57757172d20371dd4cca93f0ad8a6c598",
+  "hardware_id": "local-apple-arm64",
+  "cwd": "{engine_root}",
+  "argv": [
+    "{engine_root}/cell2fire/Cell2FireC/Cell2Fire",
+    "--input-instance-folder",
+    "{engine_root}/data/Sub40x40/",
+    "--output-folder",
+    "{output}",
+    "--ignitions",
+    "--sim-years",
+    "1",
+    "--nsims",
+    "1",
+    "--grids",
+    "--final-grid",
+    "--Fire-Period-Length",
+    "1.0",
+    "--weather",
+    "rows",
+    "--nweathers",
+    "1",
+    "--output-messages",
+    "--ROS-CV",
+    "0.0",
+    "--seed",
+    "123",
+    "--IgnitionRad",
+    "0",
+    "--HFactor",
+    "1.0",
+    "--FFactor",
+    "1.0",
+    "--BFactor",
+    "1.0",
+    "--EFactor",
+    "1.0"
+  ],
+  "expected_outputs": [
+    "Grids/Grids1/ForestGrid*.csv"
+  ],
+  "parameter_inventory": {
+    "coverage": "declared-only; engine defaults not exhaustively expanded",
+    "entries": [
+      {
+        "name": "sim-years",
+        "kind": "fixed",
+        "dimensions": 1
+      },
+      {
+        "name": "nsims",
+        "kind": "fixed",
+        "dimensions": 1
+      },
+      {
+        "name": "Fire-Period-Length",
+        "kind": "fixed",
+        "dimensions": 1
+      },
+      {
+        "name": "nweathers",
+        "kind": "fixed",
+        "dimensions": 1
+      },
+      {
+        "name": "ROS-CV",
+        "kind": "fixed",
+        "dimensions": 1
+      },
+      {
+        "name": "seed",
+        "kind": "fixed",
+        "dimensions": 1
+      },
+      {
+        "name": "IgnitionRad",
+        "kind": "fixed",
+        "dimensions": 1
+      },
+      {
+        "name": "HFactor",
+        "kind": "fixed",
+        "dimensions": 1
+      },
+      {
+        "name": "FFactor",
+        "kind": "fixed",
+        "dimensions": 1
+      },
+      {
+        "name": "BFactor",
+        "kind": "fixed",
+        "dimensions": 1
+      },
+      {
+        "name": "EFactor",
+        "kind": "fixed",
+        "dimensions": 1
+      }
+    ]
+  },
+  "data_coverage": "declared-case-inputs; runtime file reads not traced",
+  "datasets": [
+    {
+      "dataset_id": "cell2fire-upstream-sub40x40",
+      "version": "b860bcc57757172d20371dd4cca93f0ad8a6c598",
+      "role": "model-input",
+      "files": [
+        "data/Sub40x40/Data.csv",
+        "data/Sub40x40/Forest.asc",
+        "data/Sub40x40/Ignitions.csv",
+        "data/Sub40x40/Weather.csv",
+        "data/Sub40x40/fbp_lookup_table.csv"
+      ]
+    }
+  ],
+  "device": "cpu",
+  "cache_state": "uncontrolled"
+}
